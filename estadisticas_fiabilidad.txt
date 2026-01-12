@@ -1,0 +1,11 @@
+ANÁLISIS DE FIABILIDAD GFS
+==============================
+Fecha análisis: 2026-01-12 20:15
+Período: 6-7 octubre 2022
+Número de estaciones: 700
+
+ESTADÍSTICAS:
+MAE: 0.94°C
+RMSE: 1.16°C
+Bias: 0.52°C
+Correlación: 0.984
